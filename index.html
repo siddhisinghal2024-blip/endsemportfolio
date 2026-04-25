@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Home | Siddhi Singhal</title>
+<link rel="stylesheet" href="style.css">
+<style>
+.home-card{
+position: relative;
+overflow: hidden;
+background: linear-gradient(135deg, #ffffff, #f8fbff 55%, #eef5ff);
+border-radius: 28px;
+box-shadow: 0 20px 45px rgba(44, 62, 80, 0.08);
+}
+
+.home-card::after{
+content: "";
+position: absolute;
+width: 220px;
+height: 220px;
+right: -70px;
+top: -70px;
+border-radius: 50%;
+background: rgba(74, 144, 226, 0.08);
+}
+
+.home-card::before{
+content: "";
+position: absolute;
+left: -60px;
+bottom: -60px;
+width: 180px;
+height: 180px;
+border-radius: 50%;
+background: rgba(240, 160, 75, 0.08);
+}
+
+.hero-line{
+display: inline-block;
+background: #eaf3ff;
+padding: 7px 12px;
+border-radius: 999px;
+}
+
+.home-text{
+position: relative;
+z-index: 1;
+}
+
+.intro-note{
+background: #fff8ef;
+border: 1px solid #fde2bd;
+color: #7a4a11;
+padding: 12px 14px;
+border-radius: 14px;
+font-weight: 600;
+margin: 18px 0 0;
+max-width: 430px;
+}
+
+.home-buttons a{
+border-radius: 999px;
+padding: 12px 20px;
+}
+
+.home-buttons a:last-child{
+background: white;
+color: #2c3e50;
+border: 1px solid #dbeafe;
+box-shadow: none;
+}
+
+.home-buttons a:last-child:hover{
+background: #f3f8ff;
+}
+
+.highlight-box{
+background: rgba(255,255,255,0.88);
+backdrop-filter: blur(4px);
+box-shadow: 0 10px 24px rgba(74, 144, 226, 0.08);
+}
+
+.image-box{
+position: relative;
+z-index: 1;
+}
+
+.image-box::before{
+content: "";
+position: absolute;
+width: 320px;
+height: 320px;
+border-radius: 50%;
+background: linear-gradient(135deg, #dfeeff, #fff3df);
+top: 50%;
+left: 50%;
+transform: translate(-50%, -50%);
+}
+
+.profile-img{
+position: relative;
+width: 300px;
+height: 300px;
+max-width: 300px;
+max-height: 300px;
+border: 6px solid #eef5ff;
+box-shadow: 0 18px 35px rgba(44, 62, 80, 0.12);
+object-position: center 18%;
+}
+
+@media (max-width: 700px){
+.intro-note{
+max-width: none;
+}
+
+.image-box::before{
+width: 260px;
+height: 260px;
+}
+
+.profile-img{
+width: 240px;
+height: 240px;
+max-width: 240px;
+max-height: 240px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+<div class="logo">SS</div>
+<div class="nav-links">
+<a href="index.html" class="active">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+</nav>
+
+<main>
+
+<section class="home-section">
+<div class="home-card">
+<div class="home-text">
+<p class="hero-line">Business analytics and data storytelling</p>
+
+<h1>Hi, I am Siddhi Singhal</h1>
+<p class="hero-title">BSc Business Analytics Student | Aspiring Data Analyst</p>
+
+<p>
+I am a Business Analytics student with hands-on experience in Excel, SQL,
+Python, Tableau, and Power BI, with a strong interest in turning raw data into
+meaningful and actionable insights.
+</p>
+
+<p>
+I enjoy working on real-world datasets, building dashboards, and supporting
+data-driven decision-making through internships and project-based learning.
+</p>
+
+<p class="intro-note">I bring a problem-solving mindset, an eye for patterns, and a strong curiosity for using data to solve business challenges and improve performance.</p>
+
+<div class="skills-line">
+<span>Excel</span>
+<span>Python</span>
+<span>SQL</span>
+<span>Tableau</span>
+<span>Power BI</span>
+</div>
+
+<div class="home-buttons">
+<a href="projects.html">View Experience</a>
+<a href="contact.html">Let&apos;s Connect</a>
+</div>
+
+<div class="quick-highlights">
+<div class="highlight-box"><b>3</b><span>Internships</span></div>
+<div class="highlight-box"><b>5+</b><span>Core Tools</span></div>
+<div class="highlight-box"><b>2</b><span>Certifications</span></div>
+</div>
+</div>
+
+<div class="image-box">
+<img src="PHOTO.jpg" class="profile-img" alt="Siddhi Singhal Photo">
+</div>
+</div>
+</section>
+
+</main>
+
+<footer class="footer">
+
+<div class="footer-container">
+
+<div class="footer-col">
+<h3>Siddhi Singhal</h3>
+<p>Business Analytics student exploring data analysis, dashboards, and business insights.</p>
+</div>
+
+<div class="footer-col">
+<h3>Links</h3>
+<a href="index.html">Home</a>
+<a href="about.html">About</a>
+<a href="projects.html">Projects</a>
+<a href="contact.html">Contact</a>
+</div>
+
+<div class="footer-col">
+<h3>Connect</h3>
+<a href="mailto:siddhisinghal144@gmail.com">Email</a>
+<a href="https://linkedin.com/in/siddhi-singhal-601445359">LinkedIn</a>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+<p>© 2026 Siddhi Singhal</p>
+</div>
+
+</footer>
+
+</body>
+</html>
